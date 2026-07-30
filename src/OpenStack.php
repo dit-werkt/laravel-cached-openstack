@@ -19,7 +19,7 @@ class OpenStack extends BaseOpenStack
      * @param array $options OpenStack options.
      * @param Builder|null $builder OpenStack service builder.
      */
-    public function __construct(Cache $cache, array $options = [], Builder $builder = null)
+    public function __construct(Cache $cache, array $options = [], ?Builder $builder = null)
     {
         $options['identityService'] = $this->getCachedIdentityService($cache, $options);
         parent::__construct($options, $builder);
